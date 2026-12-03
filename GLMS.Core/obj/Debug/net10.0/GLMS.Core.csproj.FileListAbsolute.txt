@@ -1,0 +1,12 @@
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\bin\Debug\net10.0\GLMS.Core.deps.json
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\bin\Debug\net10.0\GLMS.Core.dll
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\bin\Debug\net10.0\GLMS.Core.pdb
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.csproj.AssemblyReference.cache
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.dll
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\refint\GLMS.Core.dll
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\GLMS.Core.pdb
+C:\Users\lab_services_student\source\repos\GLMS\GLMS.Core\obj\Debug\net10.0\ref\GLMS.Core.dll

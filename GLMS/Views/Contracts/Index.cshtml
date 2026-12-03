@@ -1,0 +1,94 @@
+﻿@model IEnumerable<GLMS.Core.Models.Contract>
+@{
+    ViewData["Title"] = "Contracts";
+    bool isAdmin = ViewBag.IsAdmin ?? false;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Contracts</h2>
+    @if (isAdmin)
+    {
+        <a asp-action="Create" class="btn btn-primary">+ New Contract</a>
+    }
+</div>
+
+@* Filter only visible to Admins *@
+@if (isAdmin)
+{
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label">Filter by Status</label>
+                    <select name="status" class="form-select">
+                        <option value="">-- All --</option>
+                        @foreach (var s in (Array)ViewBag.Statuses)
+                        {
+                            <option value="@s">@s</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Start Date</label>
+                    <input type="date" name="startDate" class="form-control" />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">End Date</label>
+                    <input type="date" name="endDate" class="form-control" />
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-outline-primary w-100">
+                        Filter
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+}
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Client</th>
+            <th>Service Level</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var contract in Model)
+        {
+            <tr>
+                <td>@contract.Client?.Name</td>
+                <td>@contract.ServiceLevel</td>
+                <td>@contract.StartDate.ToString("yyyy-MM-dd")</td>
+                <td>@contract.EndDate.ToString("yyyy-MM-dd")</td>
+                <td>
+                    <span class="badge @(contract.Status == GLMS.Core.Models.ContractStatus.Active ? "bg-success" :
+                                                  contract.Status == GLMS.Core.Models.ContractStatus.Expired ? "bg-danger" :
+                                                  contract.Status == GLMS.Core.Models.ContractStatus.OnHold ? "bg-warning" : "bg-secondary")">
+                        @contract.Status
+                    </span>
+                </td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@contract.ContractId"
+                       class="btn btn-sm btn-info">Details</a>
+                    @if (isAdmin)
+                    {
+                        <a asp-action="UpdateStatus" asp-route-id="@contract.ContractId"
+                           class="btn btn-sm btn-warning">Update Status</a>
+                        <a asp-action="Delete" asp-route-id="@contract.ContractId"
+                           class="btn btn-sm btn-danger">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

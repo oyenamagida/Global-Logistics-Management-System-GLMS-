@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "New Contract";
+}
+
+<h2>New Contract</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" enctype="multipart/form-data">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Client</label>
+                <select name="clientId" class="form-select" asp-items="ViewBag.Clients">
+                    <option value="">-- Select Client --</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Service Level</label>
+                <select name="serviceLevel" class="form-select"
+                        asp-items="ViewBag.ServiceLevels">
+                    <option value="">-- Select Level --</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Start Date</label>
+                <input type="date" name="startDate" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">End Date</label>
+                <input type="date" name="endDate" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Signed Agreement (PDF only)</label>
+                <input type="file" name="signedAgreement" class="form-control"
+                       accept=".pdf" />
+                <small class="text-muted">Optional. Only .pdf files are accepted.</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Create Contract</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>

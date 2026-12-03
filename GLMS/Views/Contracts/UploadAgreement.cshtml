@@ -1,0 +1,31 @@
+﻿@model GLMS.Core.Models.Contract
+@{
+    ViewData["Title"] = "Upload Signed Agreement";
+}
+
+<h2>Upload Signed Agreement</h2>
+<hr />
+
+<div class="alert alert-info">
+    Uploading for contract: <strong>@Model.Client?.Name</strong> —
+    @Model.ServiceLevel level
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="UploadAgreement" enctype="multipart/form-data">
+            <input type="hidden" asp-for="ContractId" />
+
+            <div class="mb-3">
+                <label class="form-label">Select PDF File</label>
+                <input type="file" name="signedAgreement"
+                       class="form-control" accept=".pdf" />
+                <small class="text-muted">Only .pdf files are accepted.</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Upload</button>
+            <a asp-action="Details" asp-route-id="@Model.ContractId"
+               class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>

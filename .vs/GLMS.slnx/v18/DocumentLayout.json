@@ -1,0 +1,1282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\glms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\glms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\dtos\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\dtos\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\glms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\glms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\glms.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\glms.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\integration\\apiwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\integration\\apiwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\glms.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\glms.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\integration\\authintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\integration\\authintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\integration\\servicerequestsintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\integration\\servicerequestsintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\integration\\contractsintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\integration\\contractsintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\dtos\\servicerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\dtos\\servicerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.api\\dtos\\athdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB97728-DDFB-4F0A-B731-8AD296E3A95C}|GLMS.API\\GLMS.API.csproj|solutionrelative:glms.api\\dtos\\athdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\factories\\factorypatterntests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\factories\\factorypatterntests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\models\\contractvalidationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\models\\contractvalidationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\services\\filevalidationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\services\\filevalidationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.tests\\services\\currencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB923F52-7B77-4792-6033-74E953A84482}|GLMS.Tests\\GLMS.Tests.csproj|solutionrelative:glms.tests\\services\\currencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\clientdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\clientdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\clients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\repositories\\contractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\repositories\\contractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\uploadagreement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\uploadagreement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\controllers\\servicerequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\interfaces\\icontractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\interfaces\\icontractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\interfaces\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\interfaces\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\servicerequests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\servicerequests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\servicerequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\services\\filevalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\services\\filevalidationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\migrations\\20260323081509_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\migrations\\20260323081509_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\clients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\clients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\clients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\repositories\\servicerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\repositories\\servicerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\clients\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\contracts\\updatestatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\contracts\\updatestatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29D78213-79A6-FBB7-05FC-3D61EC9CDCD6}|GLMS\\GLMS.csproj|solutionrelative:glms\\views\\clients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\observers\\contractstatusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\observers\\contractstatusmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\observers\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\observers\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\factories\\contractfactoryresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\factories\\contractfactoryresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\factories\\enterprisecontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\factories\\enterprisecontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\factories\\icontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\factories\\icontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\factories\\premiumcontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\factories\\premiumcontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\factories\\standardcontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\factories\\standardcontractfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\observers\\servicerequestblocker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\observers\\servicerequestblocker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\observers\\icontractobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\observers\\icontractobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\observers\\contractexpirynotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\observers\\contractexpirynotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\interfaces\\iservicerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\interfaces\\iservicerequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\models\\contractstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\models\\contractstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\models\\servicerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|c:\\users\\lab_services_student\\source\\repos\\glms\\glms.core\\migrations\\20260421105314_adduserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F64E1E-2F3C-1CD0-1883-CA587447CC54}|GLMS.Core\\GLMS.Core.csproj|solutionrelative:glms.core\\migrations\\20260421105314_adduserid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ContractsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ContractsController.cs",
+              "RelativeDocumentMoniker": "GLMS\\Controllers\\ContractsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ContractsController.cs",
+              "RelativeToolTip": "GLMS\\Controllers\\ContractsController.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAA8wB4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:47:03.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContractsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ContractsController.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\Controllers\\ContractsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ContractsController.cs",
+              "RelativeToolTip": "GLMS.API\\Controllers\\ContractsController.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAkwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:05:56.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "GLMS.API\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:05:29.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContractDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ContractDTO.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\DTOs\\ContractDTO.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ContractDTO.cs",
+              "RelativeToolTip": "GLMS.API\\DTOs\\ContractDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:01:33.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Index.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Index.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\Index.cshtml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwF0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:52:31.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Details.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Details.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\Details.cshtml",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAYwGUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:53:20.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Dockerfile",
+              "RelativeDocumentMoniker": "GLMS.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Dockerfile",
+              "RelativeToolTip": "GLMS.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-08T12:05:13.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Dockerfile",
+              "RelativeDocumentMoniker": "GLMS\\Dockerfile",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Dockerfile",
+              "RelativeToolTip": "GLMS\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-08T12:06:37.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Program.cs",
+              "RelativeToolTip": "GLMS.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:06:55.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GLMS.API.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\GLMS.API.csproj",
+              "RelativeDocumentMoniker": "GLMS.API\\GLMS.API.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\GLMS.API.csproj",
+              "RelativeToolTip": "GLMS.API\\GLMS.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T06:08:57.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Program.cs",
+              "RelativeDocumentMoniker": "GLMS\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Program.cs",
+              "RelativeToolTip": "GLMS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:56:01.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "GLMS\\Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "GLMS\\Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAYwJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:46:24.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\appsettings.json",
+              "RelativeDocumentMoniker": "GLMS\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\appsettings.json",
+              "RelativeToolTip": "GLMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T06:55:25.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GLMS.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\GLMS.csproj",
+              "RelativeDocumentMoniker": "GLMS\\GLMS.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\GLMS.csproj",
+              "RelativeToolTip": "GLMS\\GLMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T06:42:34.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GLMS.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\GLMS.Core.csproj",
+              "RelativeDocumentMoniker": "GLMS.Core\\GLMS.Core.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\GLMS.Core.csproj",
+              "RelativeToolTip": "GLMS.Core\\GLMS.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T06:44:57.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\appsettings.json",
+              "RelativeDocumentMoniker": "GLMS.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\appsettings.json",
+              "RelativeToolTip": "GLMS.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-08T06:00:41.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GLMS.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\GLMS.Tests.csproj",
+              "RelativeDocumentMoniker": "GLMS.Tests\\GLMS.Tests.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\GLMS.Tests.csproj",
+              "RelativeToolTip": "GLMS.Tests\\GLMS.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T06:43:04.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GLMS.Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:54:18.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ApiWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Integration\\ApiWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ApiWebApplicationFactory.cs",
+              "RelativeToolTip": "GLMS.Tests\\Integration\\ApiWebApplicationFactory.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:09:43.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\AuthIntegrationTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Integration\\AuthIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\AuthIntegrationTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Integration\\AuthIntegrationTests.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:10:09.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ServiceRequestsIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ServiceRequestsIntegrationTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Integration\\ServiceRequestsIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ServiceRequestsIntegrationTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Integration\\ServiceRequestsIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:11:20.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ContractsIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ContractsIntegrationTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Integration\\ContractsIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Integration\\ContractsIntegrationTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Integration\\ContractsIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T07:10:49.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "GLMS.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:35:45.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AthDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\AthDTO.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\DTOs\\AthDTO.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\AthDTO.cs",
+              "RelativeToolTip": "GLMS.API\\DTOs\\AthDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:02:56.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GLMS.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:04:56.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ServiceRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ServiceRequestDTO.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\DTOs\\ServiceRequestDTO.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ServiceRequestDTO.cs",
+              "RelativeToolTip": "GLMS.API\\DTOs\\ServiceRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:02:33.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServiceRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ServiceRequestController.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\Controllers\\ServiceRequestController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\Controllers\\ServiceRequestController.cs",
+              "RelativeToolTip": "GLMS.API\\Controllers\\ServiceRequestController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAgwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:06:39.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientDTO.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ClientDTO.cs",
+              "RelativeDocumentMoniker": "GLMS.API\\DTOs\\ClientDTO.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.API\\DTOs\\ClientDTO.cs",
+              "RelativeToolTip": "GLMS.API\\DTOs\\ClientDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:02:03.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GLMS\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GLMS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:44:08.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:31:16.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FactoryPatternTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Factories\\FactoryPatternTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Factories\\FactoryPatternTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Factories\\FactoryPatternTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Factories\\FactoryPatternTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:30:17.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CurrencyServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Services\\CurrencyServiceTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Services\\CurrencyServiceTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Services\\CurrencyServiceTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Services\\CurrencyServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:14:29.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FileValidationServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Services\\FileValidationServiceTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Services\\FileValidationServiceTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Services\\FileValidationServiceTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Services\\FileValidationServiceTests.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:28:17.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ContractValidationTests.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Models\\ContractValidationTests.cs",
+              "RelativeDocumentMoniker": "GLMS.Tests\\Models\\ContractValidationTests.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Tests\\Models\\ContractValidationTests.cs",
+              "RelativeToolTip": "GLMS.Tests\\Models\\ContractValidationTests.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAIBJwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:29:19.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Index.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Clients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Index.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Clients\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:50:46.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ClientDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\ClientDetails.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\ClientDetails.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\ClientDetails.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\ClientDetails.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAIwHcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T12:00:15.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "GLMS\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "GLMS\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-21T11:29:56.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "GLMS\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:30:20.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ServiceRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ServiceRequestsController.cs",
+              "RelativeDocumentMoniker": "GLMS\\Controllers\\ServiceRequestsController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Controllers\\ServiceRequestsController.cs",
+              "RelativeToolTip": "GLMS\\Controllers\\ServiceRequestsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwv3wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:47:41.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UploadAgreement.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\UploadAgreement.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\UploadAgreement.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\UploadAgreement.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\UploadAgreement.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:12:08.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwC0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:55:55.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ContractRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ContractRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Repositories\\ContractRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ContractRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Repositories\\ContractRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:08:55.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\Client.cs",
+              "RelativeToolTip": "GLMS.Core\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:45:43.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IContractRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IContractRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Interfaces\\IContractRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IContractRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Interfaces\\IContractRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:03:27.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:11:54.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Interfaces\\IClientRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IClientRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Interfaces\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:05:38.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "20260421105314_AddUserId.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260421105314_AddUserId.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Migrations\\20260421105314_AddUserId.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260421105314_AddUserId.cs",
+              "RelativeToolTip": "GLMS.Core\\Migrations\\20260421105314_AddUserId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:53:15.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\Repository.cs",
+              "RelativeToolTip": "GLMS.Core\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAawCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:07:39.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\ServiceRequests\\Details.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\ServiceRequests\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\ServiceRequests\\Details.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\ServiceRequests\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:55:35.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Services\\CurrencyService.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Services\\CurrencyService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Services\\CurrencyService.cs",
+              "RelativeToolTip": "GLMS.Core\\Services\\CurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:25:10.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\ServiceRequests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\ServiceRequests\\Create.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\ServiceRequests\\Create.cshtml",
+              "ViewState": "AgIAABMAAAAAKDQzMzPbvxAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:55:04.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "FileValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Services\\FileValidationService.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Services\\FileValidationService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Services\\FileValidationService.cs",
+              "RelativeToolTip": "GLMS.Core\\Services\\FileValidationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:25:21.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260323081509_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260323081509_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Migrations\\20260323081509_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260323081509_InitialCreate.cs",
+              "RelativeToolTip": "GLMS.Core\\Migrations\\20260323081509_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:15:09.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260323081250_AddGLMSTables.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs",
+              "RelativeToolTip": "GLMS.Core\\Migrations\\20260323081250_AddGLMSTables.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T08:12:50.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Details.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Clients\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Details.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Clients\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:51:53.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Edit.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Clients\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Edit.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Clients\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:51:26.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Delete.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:54:43.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ServiceRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ServiceRequestRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Repositories\\ServiceRequestRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Repositories\\ServiceRequestRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Repositories\\ServiceRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:11:15.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Clients\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Delete.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Clients\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:52:13.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Create.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\Create.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\Create.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBJwDAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:52:55.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UpdateStatus.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\UpdateStatus.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Contracts\\UpdateStatus.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Contracts\\UpdateStatus.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Contracts\\UpdateStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:54:25.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Create.cshtml",
+              "RelativeDocumentMoniker": "GLMS\\Views\\Clients\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Views\\Clients\\Create.cshtml",
+              "RelativeToolTip": "GLMS\\Views\\Clients\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T07:51:10.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ContractStatusManager.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ContractStatusManager.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Observers\\ContractStatusManager.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ContractStatusManager.cs",
+              "RelativeToolTip": "GLMS.Core\\Observers\\ContractStatusManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:33:03.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AuditLogger.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\AuditLogger.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Observers\\AuditLogger.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\AuditLogger.cs",
+              "RelativeToolTip": "GLMS.Core\\Observers\\AuditLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:32:11.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ContractFactoryResolver.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\ContractFactoryResolver.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Factories\\ContractFactoryResolver.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\ContractFactoryResolver.cs",
+              "RelativeToolTip": "GLMS.Core\\Factories\\ContractFactoryResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:29:04.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "EnterpriseContractFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\EnterpriseContractFactory.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Factories\\EnterpriseContractFactory.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\EnterpriseContractFactory.cs",
+              "RelativeToolTip": "GLMS.Core\\Factories\\EnterpriseContractFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:26:02.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IContractFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\IContractFactory.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Factories\\IContractFactory.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\IContractFactory.cs",
+              "RelativeToolTip": "GLMS.Core\\Factories\\IContractFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:23:24.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "PremiumContractFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\PremiumContractFactory.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Factories\\PremiumContractFactory.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\PremiumContractFactory.cs",
+              "RelativeToolTip": "GLMS.Core\\Factories\\PremiumContractFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:25:27.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "StandardContractFactory.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\StandardContractFactory.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Factories\\StandardContractFactory.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Factories\\StandardContractFactory.cs",
+              "RelativeToolTip": "GLMS.Core\\Factories\\StandardContractFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:24:48.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ServiceRequestBlocker.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ServiceRequestBlocker.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Observers\\ServiceRequestBlocker.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ServiceRequestBlocker.cs",
+              "RelativeToolTip": "GLMS.Core\\Observers\\ServiceRequestBlocker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:42.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "IContractObserver.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\IContractObserver.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Observers\\IContractObserver.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\IContractObserver.cs",
+              "RelativeToolTip": "GLMS.Core\\Observers\\IContractObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:05.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ContractExpiryNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ContractExpiryNotifier.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Observers\\ContractExpiryNotifier.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Observers\\ContractExpiryNotifier.cs",
+              "RelativeToolTip": "GLMS.Core\\Observers\\ContractExpiryNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:31:40.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "IServiceRequestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IServiceRequestRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Interfaces\\IServiceRequestRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IServiceRequestRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Interfaces\\IServiceRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:04:37.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "GLMS.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:02:22.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Models\\Contract.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\Contract.cs",
+              "RelativeToolTip": "GLMS.Core\\Models\\Contract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:48:14.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ContractStatus.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\ContractStatus.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Models\\ContractStatus.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\ContractStatus.cs",
+              "RelativeToolTip": "GLMS.Core\\Models\\ContractStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:46:46.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ServiceRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\ServiceRequest.cs",
+              "RelativeDocumentMoniker": "GLMS.Core\\Models\\ServiceRequest.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS.Core\\Models\\ServiceRequest.cs",
+              "RelativeToolTip": "GLMS.Core\\Models\\ServiceRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:48:50.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20260323065840_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\GLMS\\GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs",
+              "RelativeToolTip": "GLMS\\Data\\Migrations\\20260323065840_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T06:58:40.926Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

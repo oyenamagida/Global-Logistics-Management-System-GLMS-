@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GLMS.API/GLMS.API.csproj" Id="7fb97728-ddfb-4f0a-b731-8ad296e3a95c" />
+  <Project Path="GLMS.Core/GLMS.Core.csproj" />
+  <Project Path="GLMS.Tests/GLMS.Tests.csproj" />
+  <Project Path="GLMS/GLMS.csproj" />
+</Solution>

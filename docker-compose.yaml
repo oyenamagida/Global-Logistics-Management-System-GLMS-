@@ -1,0 +1,47 @@
+services:
+
+  sql-server-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: glms-db
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Password123!"
+    ports:
+      - "1433:1433"
+    networks:
+      - glms-network
+
+  glms-api:
+    build:
+      context: .
+      dockerfile: GLMS.API/Dockerfile
+    container_name: glms-api
+    ports:
+      - "5001:8080"
+    depends_on:
+      - sql-server-db
+    environment:
+      ConnectionStrings__DefaultConnection: "Server=sql-server-db;Database=GLMS_DB;User Id=sa;Password=Password123!;TrustServerCertificate=True"
+    networks:
+      - glms-network
+    restart: on-failure
+
+  glms-mvc:
+    build:
+      context: .
+      dockerfile: GLMS/Dockerfile
+    container_name: glms-mvc
+    ports:
+      - "5000:8080"
+    depends_on:
+      - glms-api
+    environment:
+      ApiBaseUrl: "http://glms-api:8080"
+      ConnectionStrings__DefaultConnection: "Server=sql-server-db;Database=GLMS_DB;User Id=sa;Password=Password123!;TrustServerCertificate=True"
+    networks:
+      - glms-network
+    restart: on-failure
+
+networks:
+  glms-network:
+    driver: bridge

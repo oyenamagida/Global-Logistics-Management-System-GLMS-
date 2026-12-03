@@ -1,0 +1,119 @@
+﻿@model GLMS.Core.Models.Contract
+@{
+    ViewData["Title"] = "Contract Details";
+    bool isAdmin = ViewBag.IsAdmin ?? false;
+}
+
+<h2>Contract Details</h2>
+<hr />
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<dl class="row">
+    <dt class="col-sm-3">Client</dt>
+    <dd class="col-sm-9">@Model.Client?.Name</dd>
+
+    <dt class="col-sm-3">Service Level</dt>
+    <dd class="col-sm-9">@Model.ServiceLevel</dd>
+
+    <dt class="col-sm-3">Start Date</dt>
+    <dd class="col-sm-9">@Model.StartDate.ToString("yyyy-MM-dd")</dd>
+
+    <dt class="col-sm-3">End Date</dt>
+    <dd class="col-sm-9">@Model.EndDate.ToString("yyyy-MM-dd")</dd>
+
+    <dt class="col-sm-3">Status</dt>
+    <dd class="col-sm-9">
+        <span class="badge @(Model.Status == GLMS.Core.Models.ContractStatus.Active ? "bg-success" :
+                          Model.Status == GLMS.Core.Models.ContractStatus.Expired ? "bg-danger" :
+                          Model.Status == GLMS.Core.Models.ContractStatus.OnHold ? "bg-warning" : "bg-secondary")">
+            @Model.Status
+        </span>
+    </dd>
+
+    <dt class="col-sm-3">Signed Agreement</dt>
+    <dd class="col-sm-9">
+        @if (Model.SignedAgreementFileName != null)
+        {
+            <a asp-action="DownloadAgreement" asp-route-id="@Model.ContractId"
+               class="btn btn-sm btn-outline-primary">
+                📄 Download @Model.SignedAgreementFileName
+            </a>
+        }
+        else
+        {
+            <span class="text-muted">No agreement uploaded yet.</span>
+        }
+        @* Both Admins and Clients can upload *@
+        <a asp-action="UploadAgreement" asp-route-id="@Model.ContractId"
+           class="btn btn-sm btn-outline-secondary ms-2">
+            📎 Upload PDF
+        </a>
+    </dd>
+</dl>
+
+<h4 class="mt-4">Service Requests</h4>
+<hr />
+
+@if (Model.Status == GLMS.Core.Models.ContractStatus.Active)
+{
+    <a asp-controller="ServiceRequests" asp-action="Create"
+       asp-route-contractId="@Model.ContractId"
+       class="btn btn-success mb-3">+ New Service Request</a>
+}
+else
+{
+    <div class="alert alert-warning">
+        Service requests can only be created for <strong>Active</strong> contracts.
+        This contract is currently <strong>@Model.Status</strong>.
+    </div>
+}
+
+@if (Model.ServiceRequests?.Any() == true)
+{
+    <table class="table table-sm table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Description</th>
+                <th>Cost (USD)</th>
+                <th>Cost (ZAR)</th>
+                <th>Status</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var sr in Model.ServiceRequests)
+            {
+                <tr>
+                    <td>@sr.Description</td>
+                    <td>$@(sr.CostUSD.ToString("N2"))</td>
+                    <td>R@(sr.CostZAR.ToString("N2"))</td>
+                    <td>@sr.Status</td>
+                    <td>@(sr.CreatedDate.ToString("yyyy-MM-dd"))</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="text-muted">No service requests yet.</p>
+}
+
+<div class="mt-3">
+    @if (isAdmin)
+    {
+        <a asp-action="UpdateStatus" asp-route-id="@Model.ContractId"
+           class="btn btn-warning">Update Status</a>
+        <a asp-action="Delete" asp-route-id="@Model.ContractId"
+           class="btn btn-danger">Delete</a>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>

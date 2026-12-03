@@ -1,0 +1,61 @@
+﻿@model GLMS.Core.Models.ServiceRequest
+@{
+    ViewData["Title"] = "New Service Request";
+    var contract = ViewBag.Contract as GLMS.Core.Models.Contract;
+    decimal exchangeRate = ViewBag.ExchangeRate ?? 18.50m;
+}
+
+<h2>New Service Request</h2>
+<hr />
+
+<div class="alert alert-info">
+    <strong>Contract:</strong> @contract?.ServiceLevel level |
+    <strong>Client:</strong> @contract?.Client?.Name |
+    <strong>Live USD/ZAR Rate:</strong> R@(exchangeRate.ToString("N4"))
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <input type="hidden" name="ContractId" value="@contract?.ContractId" />
+            <input type="hidden" name="exchangeRate" value="@exchangeRate" />
+
+            <div class="mb-3">
+                <label class="form-label">Description</label>
+                <textarea name="Description" class="form-control" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Cost (USD)</label>
+                <input type="number" name="CostUSD" id="costUSD"
+                       class="form-control" step="0.01" min="0" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Estimated Cost (ZAR)</label>
+                <input type="text" id="costZAR" class="form-control"
+                       readonly placeholder="Auto-calculated" />
+                <small class="text-muted">
+                    Calculated at rate of R@(exchangeRate.ToString("N4")) per USD
+                </small>
+            </div>
+
+            <button type="submit" class="btn btn-success">Submit Request</button>
+            <a asp-controller="Contracts" asp-action="Details"
+               asp-route-id="@contract?.ContractId"
+               class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Auto-calculate ZAR when USD is entered
+        document.getElementById('costUSD').addEventListener('input', function () {
+            const usd = parseFloat(this.value) || 0;
+            const rate = @exchangeRate;
+            const zar = (usd * rate).toFixed(2);
+            document.getElementById('costZAR').value = 'R ' + zar;
+        });
+    </script>
+}

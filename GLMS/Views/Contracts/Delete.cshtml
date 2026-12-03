@@ -1,0 +1,18 @@
+﻿@model GLMS.Core.Models.Contract
+@{
+    ViewData["Title"] = "Delete Contract";
+}
+
+<h2>Delete Contract</h2>
+<hr />
+
+<div class="alert alert-danger">
+    Are you sure you want to delete this contract for
+    <strong>@Model.Client?.Name</strong>?
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="ContractId" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

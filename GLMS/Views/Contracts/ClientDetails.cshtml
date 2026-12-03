@@ -1,0 +1,137 @@
+﻿@model GLMS.Core.Models.Contract
+@{
+    ViewData["Title"] = "My Contract";
+}
+
+<h2>My Contract</h2>
+<hr />
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">@TempData["Message"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="card mb-4">
+    <div class="card-header bg-dark text-white">
+        <strong>Contract Information</strong>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-4">Client Name</dt>
+            <dd class="col-sm-8">@Model.Client?.Name</dd>
+
+            <dt class="col-sm-4">Service Level</dt>
+            <dd class="col-sm-8">
+                <span class="badge bg-primary">@Model.ServiceLevel</span>
+            </dd>
+
+            <dt class="col-sm-4">Start Date</dt>
+            <dd class="col-sm-8">@Model.StartDate.ToString("yyyy-MM-dd")</dd>
+
+            <dt class="col-sm-4">End Date</dt>
+            <dd class="col-sm-8">@Model.EndDate.ToString("yyyy-MM-dd")</dd>
+
+            <dt class="col-sm-4">Status</dt>
+            <dd class="col-sm-8">
+                <span class="badge @(Model.Status == GLMS.Core.Models.ContractStatus.Active ? "bg-success" :
+                                          Model.Status == GLMS.Core.Models.ContractStatus.Expired ? "bg-danger" :
+                                          Model.Status == GLMS.Core.Models.ContractStatus.OnHold ? "bg-warning" : "bg-secondary")">
+                    @Model.Status
+                </span>
+            </dd>
+        </dl>
+    </div>
+</div>
+
+@* Signed Agreement Section — Client can upload *@
+<div class="card mb-4">
+    <div class="card-header bg-dark text-white">
+        <strong>Signed Agreement</strong>
+    </div>
+    <div class="card-body">
+        @if (Model.SignedAgreementFileName != null)
+        {
+            <p>
+                <a asp-action="DownloadAgreement" asp-route-id="@Model.ContractId"
+                   class="btn btn-outline-primary">
+                    📄 Download @Model.SignedAgreementFileName
+                </a>
+            </p>
+        }
+        else
+        {
+            <p class="text-muted">No signed agreement uploaded yet.</p>
+        }
+
+        <hr />
+        <h6>Upload Signed Agreement (PDF only)</h6>
+        <form asp-action="UploadAgreement" enctype="multipart/form-data" method="post">
+            <input type="hidden" name="id" value="@Model.ContractId" />
+            <div class="mb-3">
+                <input type="file" name="signedAgreement"
+                       class="form-control" accept=".pdf" />
+                <small class="text-muted">Only .pdf files are accepted.</small>
+            </div>
+            <button type="submit" class="btn btn-primary">📎 Upload PDF</button>
+        </form>
+    </div>
+</div>
+
+@* Service Requests Section — read only list + create if Active *@
+<div class="card mb-4">
+    <div class="card-header bg-dark text-white">
+        <strong>Service Requests</strong>
+    </div>
+    <div class="card-body">
+        @if (Model.Status == GLMS.Core.Models.ContractStatus.Active)
+        {
+            <a asp-controller="ServiceRequests" asp-action="Create"
+               asp-route-contractId="@Model.ContractId"
+               class="btn btn-success mb-3">+ New Service Request</a>
+        }
+        else
+        {
+            <div class="alert alert-warning">
+                Service requests can only be created for <strong>Active</strong>
+                contracts. This contract is currently <strong>@Model.Status</strong>.
+            </div>
+        }
+
+        @if (Model.ServiceRequests?.Any() == true)
+        {
+            <table class="table table-sm table-striped">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Description</th>
+                        <th>Cost (USD)</th>
+                        <th>Cost (ZAR)</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var sr in Model.ServiceRequests)
+                    {
+                        <tr>
+                            <td>@sr.Description</td>
+                            <td>$@(sr.CostUSD.ToString("N2"))</td>
+                            <td>R@(sr.CostZAR.ToString("N2"))</td>
+                            <td>@sr.Status</td>
+                            <td>@(sr.CreatedDate.ToString("yyyy-MM-dd"))</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p class="text-muted">No service requests yet.</p>
+        }
+    </div>
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Back to My Contracts</a>
